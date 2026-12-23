@@ -31,9 +31,16 @@ java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-clas
 ```
 ## License
 
-The original source code for this project is licensed
-under the MIT License.
+Copyright (c) 2026 Rajvardhan Dutt Sharma.
 
-Third-party artwork and other assets are excluded
-from this license and remain subject to their
-respective creators' licensing terms.
+All rights reserved.
+
+The source code and original materials in this repository
+are provided for viewing and educational purposes only.
+
+No permission is granted to copy, modify, redistribute,
+or use this code in other projects without prior written
+permission from the copyright holder.
+
+Third-party assets remain subject to their respective
+licenses and terms.
