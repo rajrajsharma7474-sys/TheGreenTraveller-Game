@@ -27,4 +27,13 @@ javac -cp junit-platform-console-standalone-1.14.3.jar *.java
 
 ```bash
 java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-class-path
+
 ```
+## License
+
+The original source code for this project is licensed
+under the MIT License.
+
+Third-party artwork and other assets are excluded
+from this license and remain subject to their
+respective creators' licensing terms.
