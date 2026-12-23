@@ -1,0 +1,30 @@
+# The Green Traveller
+
+## Author
+
+**[Rajvardhan]**
+
+Built with the AI coding model **Qwen 3** using **Zoo Code**.
+
+
+## Running the Game
+
+Run the commands below from the top-level folder of the project workspace in Ed to launch the game.
+
+### 1. Start the game
+
+```bash
+java Main.java
+```
+
+### 2. Compile the Java files
+
+```bash
+javac -cp junit-platform-console-standalone-1.14.3.jar *.java
+```
+
+### 3. Run the tests
+
+```bash
+java -jar junit-platform-console-standalone-1.14.3.jar execute -cp . --scan-class-path
+```

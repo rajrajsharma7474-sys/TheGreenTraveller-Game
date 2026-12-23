@@ -4,7 +4,7 @@ import java.awt.*;
  * Interface Sprite
  * Default methods to implement 2d sprite objects
  *
- * @author Purdue CS
+ * @author Rajvardhan Dutt Sharma
  * @version April 10, 2026
  */
 

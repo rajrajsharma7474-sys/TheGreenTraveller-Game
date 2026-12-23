@@ -1,0 +1,369 @@
+{
+ "frames": {
+  "extra-life-idle-00": {
+   "frame": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-idle-01": {
+   "frame": {
+    "x": 24,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-idle-02": {
+   "frame": {
+    "x": 48,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-idle-03": {
+   "frame": {
+    "x": 72,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-idle-04": {
+   "frame": {
+    "x": 96,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-idle-05": {
+   "frame": {
+    "x": 120,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 125
+  },
+  "extra-life-collected-00": {
+   "frame": {
+    "x": 0,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  },
+  "extra-life-collected-01": {
+   "frame": {
+    "x": 24,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  },
+  "extra-life-collected-02": {
+   "frame": {
+    "x": 48,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  },
+  "extra-life-collected-03": {
+   "frame": {
+    "x": 72,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  },
+  "extra-life-collected-04": {
+   "frame": {
+    "x": 96,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  },
+  "extra-life-collected-05": {
+   "frame": {
+    "x": 120,
+    "y": 22,
+    "w": 24,
+    "h": 22
+   },
+   "rotated": false,
+   "trimmed": false,
+   "spriteSourceSize": {
+    "x": 0,
+    "y": 0,
+    "w": 24,
+    "h": 22
+   },
+   "sourceSize": {
+    "w": 24,
+    "h": 22
+   },
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "duration": 71
+  }
+ },
+ "animations": {
+  "idle": [
+   "extra-life-idle-00",
+   "extra-life-idle-01",
+   "extra-life-idle-02",
+   "extra-life-idle-03",
+   "extra-life-idle-04",
+   "extra-life-idle-05"
+  ],
+  "collected": [
+   "extra-life-collected-00",
+   "extra-life-collected-01",
+   "extra-life-collected-02",
+   "extra-life-collected-03",
+   "extra-life-collected-04",
+   "extra-life-collected-05"
+  ]
+ },
+ "meta": {
+  "app": "https://vinish.dev/",
+  "version": "1.0",
+  "image": "extra-life.png",
+  "format": "RGBA8888",
+  "size": {
+   "w": 144,
+   "h": 44
+  },
+  "scale": "1",
+  "frameTags": [
+   {
+    "name": "idle",
+    "from": 0,
+    "to": 5,
+    "direction": "forward"
+   },
+   {
+    "name": "collected",
+    "from": 6,
+    "to": 11,
+    "direction": "forward"
+   }
+  ],
+  "vinish": {
+   "pixelArt": true,
+   "scaling": "nearest neighbour (turn off smoothing)",
+   "cell": [
+    24,
+    22
+   ],
+   "pivot": {
+    "x": 0.5,
+    "y": 0.8182
+   },
+   "groundLinePx": 18,
+   "facing": "right",
+   "fps": {
+    "idle": 8,
+    "collected": 14
+   },
+   "loop": {
+    "idle": true,
+    "collected": false
+   }
+  }
+ }
+}
