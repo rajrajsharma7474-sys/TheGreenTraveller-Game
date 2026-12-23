@@ -6,6 +6,13 @@
 
 Built with the AI coding model **Qwen 3** using **Zoo Code**.
 
+## Cloning the Repository
+
+```bash
+git clone https://github.com/rajrajsharma7474-sys/TheGreenTraveller-Game.git
+cd TheGreenTraveller-Game
+```
+
 
 ## Running the Game
 
