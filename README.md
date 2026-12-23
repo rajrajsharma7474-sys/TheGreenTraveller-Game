@@ -2,7 +2,7 @@
 
 ## Author
 
-**[Rajvardhan]**
+**Rajvardhan Dutt Sharma**
 
 Built with the AI coding model **Qwen 3** using **Zoo Code**.
 
